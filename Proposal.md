@@ -103,7 +103,7 @@ Group visitors prefer to share their idea towards the artworks with their compan
 
 Overall, we gain some useful strategy from field observation. In this exhibition, the curator redisplay the objects which existed in the painting. We are not sure what’s the intention of that, but it can be a storytelling method to build an environment of “reality”. The spectators can view the scene that the artists also viewed while painting.
 
-##2.4 Insights from existing solutions in the museum
+## 2.4 Insights from existing solutions in the museum
 As part of the background research, the team have also run analysis of existing solutions. The team was specifically looking for solutions that are:
 * to some extent have social & mobile aspects, 
 * could enhance visitor’s experience,
@@ -188,14 +188,14 @@ We have realized the challenge of designing for social interaction among visitor
 ## 3.2 Project aims
 The objective of our project is to explore the key factors that makes people connected to the exhibitions in a museum. Through the use of social and mobile technologies, we will look at ways to motivate social interaction among museum visitors and encourage a connection between visitors and exhibitions. The presentation of artist details can be seen as captions next to a display and in some instances and interactive display of an exhibit presents more information to the visitors. Though information about the author does give insight and background that enables the visitor to be connected to artwork, our project is looking beyond the mere display of more information to capture and maintain visitors’ connection with a piece. We want to extend the discussion surrounding artwork beyond the walls of the walls of the museum. There are also existing websites and social media pages such as Facebook where users get to leave comments for galleries at large however we are focused on a shared personal experience. The diagram below illustrates the aims surrounding the project of MuseumX.
 
-## 3.3 Target Audience##
+## 3.3 Target Audience
 Our target audience is a group of people who like to visit museums. The target audience is not limited by specific demographic, neither by professional area, nor age group, but it can be separated into two parts.  Firstly, we are focusing on those who likes to visit the museums alone. Based on our research these kind of people like individual experience in museums because they are not distracted or guided by the group, but they are still open to share their ideas & opinions of exhibitions with others. We are also focusing on those who come at the museum alone without any background who find it difficult to establish a connection with the exhibition because they have no ability to communicate with others and build an interpretations/understand the artworks. Secondly, we are also focusing on people who come to the exhibition in a group as these people may also find it difficult to establish a connection between them and exhibits.
 
 Additionally, we are not focusing on those who are scholars, connoisseur or professionals in art. Based on our research these people either already have a particular interest to the installations, initial background about what they are going to see, good knowledge about the artist or they are happy to explore the museums themselves delving deeper into the labels and exploring artworks in details. Whether they have an initial background or not, they are already feel a connection to the exhibitions as museum is a special place for inspiration, relaxation or knowledge. Therefore they have no need for additional technological interventions.
 
-## 3.4 Critique of existing solutions & how our approach is different##
+## 3.4 Critique of existing solutions & how our approach is different
 
-## 3.5 Connection to social & mobile theories##
+## 3.5 Connection to social & mobile theories
 Tangible device would be an ideal platform to present our concept which can connect different spectator with artworks for collaboration and communication. This device can be found in a particular space where . Hence, it is a combination of both mobile and social.
 
 Social Interaction: Our concepts support social interaction where people can have a group conversation to share their perspectives
