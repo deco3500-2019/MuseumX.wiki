@@ -295,7 +295,9 @@ Fosh, L., Benford, S., Reeves, S., & Koleva, B. (2014, April). Gifting personal 
 Heath, C., & Vom Lehn, D. (2004). Configuring Reception: (Dis-) Regarding the ‘Spectator’ in Museums and Galleries. Theory, Culture & Society, 21(6), 43-65.
 
 Inscho, J. (2017). How the Oakland Museum of California Blew My Mind (and Captured My Heart). Medium. Retrieved from: [https://medium.com/@jinscho/how-the-oakland-museum-of-california-blew-my-mind-and-captured-my-heart-d165ab54515b]
+
 Koushik, M., Lee, E., Pieroni, L., Sun, E., & Yeh, C. (2010). Re-envisioning the Museum Experience: Combining New Technology with Social-Networking. Lecture Notes in Computer Science, LNCS-6243, 248-253.
+
 Lanir, J., Wecker, A. J., Kuflik, T., & Felberbaum, Y. (2016). Shared mobile displays: An exploratory study of their use in a museum setting. Personal and Ubiquitous Computing, 20(4), 635–651. https://doi.org/10.1007/s00779-016-0931-y
 
 Li, R., & Liew, A. (2015). An interactive user interface prototype design for enhancing on-site museum and art gallery experience through digital technology. Museum Management And Curatorship, 30(3), 208-229. doi: 10.1080/09647775.2015.1042509
