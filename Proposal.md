@@ -120,12 +120,12 @@ Results of evaluation have shown that half of users installed it from the museum
 
 3. **Jeffrey Inscho in the Oakland Museum in California, 2017 (Inscho, 2017)** - Although this example is not mobile, it is still a social solution. Here museum provokes a discussion between guests on the event that happened more than 200 years ago. The presented solution is very accessible, it does not require anything specific for participation (like installing an app), it's anonymous and everyone still can see it. The author of that article admired by museum’s approach to be for community. Another example that he noticed was a question about how they would fix a system related to a political situation. As it can be seen here, the museum dedicated a whole wall for the discussion, that means it is important and in demand between visitors.  
 
-![Pictur3](https://user-images.githubusercontent.com/54301507/64339556-af9b4000-d027-11e9-8025-a6785eff58a6.png)
+![3-01](https://user-images.githubusercontent.com/54301507/64346193-08bda080-d035-11e9-90c1-351f2be41897.png)
 
 One more example from that museum was listening station where visitors could listen to conversations of other real visitors about their impressions and other interesting discussions. 
 On the example below is captured a wall about people who were born in california. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left hand side. By doing this museum provides visitors with an opportunity to leave their own landmark and through this makes them feel more connected as well.
  
-![Picture 4](https://user-images.githubusercontent.com/54301507/64339562-b0cc6d00-d027-11e9-9262-8b0c0c14182c.png)
+![4-01](https://user-images.githubusercontent.com/54301507/64346357-52a68680-d035-11e9-9def-270244a335d9.png)
 
 4. **Google Arts and Culture** - This mobile application differs from mentioned above because it is much more functional and works perfectly well. Moreover, it is free and not focused on the specific museum. The account application is linked to Google account so user can save liked materials. The application provides with function of visiting a museum through 3D projection; have articles about specific collections or artefacts, artists, high-quality pictures of artefacts; AR-option to see an object in a real size through your device; function to take a selfie and find matches with various portraits. 
 ![emma-01](https://user-images.githubusercontent.com/54301507/64344962-ce530400-d032-11e9-85d0-48d3e64ef836.png)
@@ -168,7 +168,7 @@ The intention behind this concept is to provide the stimulus for discussions sur
 It was also observed that participants would first pay attention to individual pieces but this concept will also promote the discovery of the relationship of this artwork to other items displayed during the exhibit by mapping relationship displayed on the wall. 
 
 The image below shows the rough work of arriving at this concept.
-
+![ZJ-01](https://user-images.githubusercontent.com/54301507/64345475-c6e02a80-d033-11e9-8c94-6a82f2f7ae46.png)
 
 
 **About the Artist (gadget)**
