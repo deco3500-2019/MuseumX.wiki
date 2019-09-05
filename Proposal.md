@@ -137,7 +137,7 @@ On the example below is captured a wall about people who were born in california
 Their findings showed that visitors we charmed by listening to recordings of characters and memories being recorded, and these triggered even some conversations between strangers. The prototype triggered memories of the family members, promoted discussions between them. Additionally, visitors evoked “rich sensory relationships to some of the tangible objects” and that people valued them as a physical reminder of their interaction in a museum.  It was also shown that people wanted to access the portal after their visit and to show relative memories that have been recorded. Although the project was created for the living history museum which context can be different from the art museums, this project provides a valuable insights how memories, comments or reflections of other people can trigger social interaction and promote individual connection to the space. It also shows that allowing people to generate their own content making the space personally significant for the users. While the project showed its success, there still can be some space for improvements. The fact that visitors can listen and record memories by the personal mobile phone make this experience more individual restricting others who are in the group to hear and discuss the same information.
 
 # Design Opportunity / Concept 
-##3.1 Specific Design opportunity & rationale
+## 3.1 Specific Design opportunity & rationale
 This section looks at the specific though very different concepts the team has arrived on. These concepts are derived from an initial domain research conducted, and a preliminary contextual inquiry including observations, interviews, and object inventory. The aim of these concepts we have suggested coincides with the overall aim of the project: motivating visitors connection to museum exhibitions particularly Art Galleries (note that museum exhibitions are not limited to a physical location). Some concepts will be mentioned briefly while the ones that are explored in greater depth are possible concepts for this project moving forward.
 
 The concepts were also guided by the following guidelines:
@@ -146,12 +146,15 @@ The concepts were also guided by the following guidelines:
 * Project focus: How/ What makes people connected to exhibitions in a museum?
 
 **Art Emotions**
+
 A platform of existing exhibitions and their locations. Users visit this platform online and explore artwork there. Visitors share how the artwork makes them feel inside with the option to make their comment public for others to see, share, comment, or like. If the comment is made public the user gets to connect with others who share an interest in the same artwork.
 
 **My Art Part**
+
 This is an online platform where users also browse exhibitions but the content shared is limited to the context of the art or artist of the work. Users share this information with other users of the platform.
 
 **Art Reality**
+
 Users get to stream and tour exhibits/ galleries together regardless of geographical location. Users of this platform have the option of touring in single or multiplayer mode.
 
 **Social Network Museum**
@@ -161,20 +164,20 @@ The image below shows the rough work of arriving at this concept.
 ![lena](https://user-images.githubusercontent.com/54301507/64345265-605b0c80-d033-11e9-8363-4b9cf3805f7e.jpeg)
 
 
-Interactive Wall
+**Interactive Wall**
+
 The display wall has sensors that detect hand motion in proximity to artwork displayed. When a motion is detected animated information appears on the wall. The information includes personal details of the artist surrounding their life at the time of the artwork.
 This concept is intended for both groups and individuals. Individuals maintain the choice of choosing which artwork to explore. During an interview (insight from round two interviews) a man who said he often visits alone and prefers it that way to look at specific pieces because he knows the artist and knows about their history so that choice remains with him as well as groups benefit from shared display and therefore spark discussions among them about the artwork insight from an observation at QAGOMA where persons visiting in groups were not visibly/ actively exploring the artwork but instead just strolling through exhibition.
 The intention behind this concept is to provide the stimulus for discussions surrounding the artwork.
 It was also observed that participants would first pay attention to individual pieces but this concept will also promote the discovery of the relationship of this artwork to other items displayed during the exhibit by mapping relationship displayed on the wall. 
 
-The image below shows the rough work of arriving at this concept.
-![ZJ-01](https://user-images.githubusercontent.com/54301507/64345475-c6e02a80-d033-11e9-8c94-6a82f2f7ae46.png)
-
 
 **About the Artist (gadget)**
+
 This is a pocket-sized tangible technology that will be given (optional/ if they want it) to visitors upon entering the gallery. There are sockets allocated to each artwork and the gadget is pluggable to them. When the visitor plugs their gadget into the socket it presents background information about and stories surrounding the artwork (usually the artists intention behind the piece. The intention behind this concept create a connection between the artwork and visitor to the exhibition as one interviewee (round two interview insights) puts it very well when he visited QAGOMA with his friend and they didn’t understand an aboriginal piece and explains that there is something missing that doesn’t allow them to interpret the artwork. He described it as a gap between them and the artwork, because they did not know the author. He continued that knowing the author will give him some insight to the intended meaning behind the artwork he is exploring. Also based on the study of shared mobile display for this space (Lanir, Wecker, Kuflik, & Felberbaum, 2016) does indicate that a shared larger display does motivate group cohesion, should everyone participate in a collective tour of the exhibition.
 
 **Map on the Wall**
+
 Rather than focusing on exploring the author of a piece this concept looks at the connection between this artwork and other displays that are a part of the exhibition to bridge the gap between users and artwork. When we visited a smaller more private art gallery, it displayed an exhibition of Papua New Guinea. As we walked through and had a guide, someone who works at the gallery, who explained the connections between art pieces. In one scenario there is a painting of a man of significance in their culture. In this painting he wore a colourful crown made of bird feathers. There were also three other paintings each of a special type of bird within the culture. In that he provided a connection between the artworks which for us (the research team) were able to benefit from a deeper understanding of the piece. There were also three art illustrations of DOUK DOUK dancers as well as paintings of celebration that connects these pieces. Based on this connection, we were touring the art gallery.
 
 
@@ -182,10 +185,10 @@ Rather than focusing on exploring the author of a piece this concept looks at th
 
 We have realized the challenge of designing for social interaction among visitors who share a common interest in this environment. Going forward we will further explore the concept of Social Network for Museums.
 
-##3.2 Project aims##
+## 3.2 Project aims
 The objective of our project is to explore the key factors that makes people connected to the exhibitions in a museum. Through the use of social and mobile technologies, we will look at ways to motivate social interaction among museum visitors and encourage a connection between visitors and exhibitions. The presentation of artist details can be seen as captions next to a display and in some instances and interactive display of an exhibit presents more information to the visitors. Though information about the author does give insight and background that enables the visitor to be connected to artwork, our project is looking beyond the mere display of more information to capture and maintain visitors’ connection with a piece. We want to extend the discussion surrounding artwork beyond the walls of the walls of the museum. There are also existing websites and social media pages such as Facebook where users get to leave comments for galleries at large however we are focused on a shared personal experience. The diagram below illustrates the aims surrounding the project of MuseumX.
 
-##3.3 Target Audience##
+## 3.3 Target Audience##
 Our target audience is a group of people who like to visit museums. The target audience is not limited by specific demographic, neither by professional area, nor age group, but it can be separated into two parts.  Firstly, we are focusing on those who likes to visit the museums alone. Based on our research these kind of people like individual experience in museums because they are not distracted or guided by the group, but they are still open to share their ideas & opinions of exhibitions with others. We are also focusing on those who come at the museum alone without any background who find it difficult to establish a connection with the exhibition because they have no ability to communicate with others and build an interpretations/understand the artworks. Secondly, we are also focusing on people who come to the exhibition in a group as these people may also find it difficult to establish a connection between them and exhibits.
 
 Additionally, we are not focusing on those who are scholars, connoisseur or professionals in art. Based on our research these people either already have a particular interest to the installations, initial background about what they are going to see, good knowledge about the artist or they are happy to explore the museums themselves delving deeper into the labels and exploring artworks in details. Whether they have an initial background or not, they are already feel a connection to the exhibitions as museum is a special place for inspiration, relaxation or knowledge. Therefore they have no need for additional technological interventions.
@@ -201,4 +204,112 @@ Interact with surrounding environment
 Our design will be located in the museum, visitors can participate in this cultural space.
 
 # 4. Plan of Work
-<img width="800" alt="Screen Shot 2019-09-05 at 9 53 20 pm" src="https://user-images.githubusercontent.com/54301507/64339583-b7f37b00-d027-11e9-8023-d90fc539ffd5.png">
+
+<img width="709" alt="Screen Shot 2019-09-05 at 11 52 59 pm" src="https://user-images.githubusercontent.com/54301507/64348313-5091f700-d038-11e9-919d-ec45a1981857.png">
+
+
+**Part 1 (week 8) - Initial requirements and Design**
+During week 8 we will be focusing on further understanding of our users. Having several concepts, the team will organise a poster session where we will present existing ideas for the users judgement. Posters will allow users to reflect on what they like/dislike in the proposed solutions, what could be improved and spark more discussions around the topic of connection to the museum exhibitions. Additional semi-structured interview will allow to understand deeper the emotional effects from the exhibitions and try to understand how to provoke visitors to feel more connected with exhibition. Analysis of data collected will help us to choose one concept and refine the final idea. Additionally, we will organise the design workshop and invite some people who are representatives of the target audience. The workshop will incorporate activities that will relate to the chosen concept. User’s will be asked to perform several actions and discuss with us about their reflections. They then will be invited for shared discussion of their experiences with other people. Group activity can be also an appropriate step during this workshop as most probably the solution will focus on the social interaction in one space. Therefore we can also collect the data of how people feel while interacting with each other working on one activity. After analysis of the data collected we will be able to document system requirements and propose our final concept.
+
+**Part 2 (week 9) - Low-fidelity Prototype and Evaluation**
+During week 9 we will be also getting some feedback regarding our concept during the stand-up session which can help us to refine our idea. During this week we also plan to make a low-fidelity, perhaps a paper prototype session, to refine the idea with users. This testing session will be more focused on understanding of user's actions in this context and possible types of interaction that we need to incorporate to our later version of prototype. The team will also plan what is needed for the digital prototype, identify features to be tested and technology to use.
+
+**Part 3 (week 10) - Prototype & Evaluation**
+During week 10 we will complete the work on the digital prototype and will conduct usability testing with our target audience. During this evaluation session, we will have several goals: 1) evaluate the usability of our prototype; 2) understand user’s feelings and emotions in regards to their connection to the exhibition. Therefore during the evaluation session, we will ask users to think aloud during interaction with our prototype. Will will also conduct additional interviews to collect qualitative data where we will focus more on the emotional component,  their attitude towards the solution, if it is helpful in establishing connection and possible improvements for the prototype.
+
+**Part 4 (week 11-12) - Iteration & Evaluation**
+During week 11 after the previous round of usability testing and evaluation of user feedback, we will refine our system requirements as well as making improvements of the digital prototype/adding more functions. During week 12 we will conduct the final testing session. As well as testing the usability of our system, this round will be also focusing on evaluation of user’s interaction with closer focus to the context. Users will be invited to the space which may be decorated as environment which is close to the museum setup in regards to our concept. Because our target audience is those who come to the museum individually as well as those who are in the group, users will be allocated with specific roles.  During this session, several team members will collect video and textual data of the observations which will be later analysed in details. Observations will help us to reveal the interaction problems between participants, their social behavior within the space and also analyse difficulties they had with the interface. Additional interviews will also be conducted to get sufficient user’s feedback regarding their experience, and to identify if mobile and social aspect of the concept promote users to accomplish their goal. 
+
+**Part 5 (week 13) - Final Prototype**
+The analysis from previous evaluation session will inform changes in our final interactive prototype that will be improved by the showcase event. During week 13 team will design the Concept poster and prepare pitch of concept to present it for the public.
+
+# 5. Team
+
+Emma Safarova is at her final semester of masters program on Interaction Design. She has a strong background and industry experience in Marketing and Product Management, Public Relations. Apart from her experience, her key strengths lie in planning, collaboration and design ideation activities, user research, design and prototyping skills. However, her weaknesses are in coding and programming. She has a particular interest in this project because she considers herself as “culture-vulture” person and she would love to learn the history of Arts some day. Throughout the project she wishes to oilish her user research skills and concept development based on insights from the field. She is also keen on improving her skills in design of materials for final demonstration. 
+
+Zhijiang is an interaction design student with a deep understanding of the concept of human-computer interaction as well as the design process of the entire project. He is proficient in graphic design software such as AI, PS, and has experience in making prototypes. He can play the role of designer and can provide professional ideas in terms of user-interface design in the team.
+Strengths: Good at time management and have a strong sense of responsibility, able to complete the assigned tasks on time. Have the curiosity about new things and can provide innovative and meaningful ideas for the team. 
+Weakness: Lack of critical thinking; shy to express own opinion when disagree with some ideas.
+
+Chuike is also an interaction design student and is in her second semester of the program. She enjoys working with children and wants to explore designing educational technology for that audience. Her strengths are planning and organizing, thinking outside the box, and working effectively/ cooperatively in a team. A weakness of hers is that she is sometimes quite focused on a problem which might hinder her seeing it from another perspective but, she is working on it and being apart of this group is more opportunity to do so. She aspires to be more open, and more receptive to new ideas, methods, and ways of thinking as this will benefit the natural flow of the team. Objectively she is prepared to work with the team to advance our collective objectives.
+
+Elena is at her final semester of the masters program on Interaction Design. She has a working experience in the industry as a System analyst and IT Product Manager. She has a passion to create a design that will be meaningful for people and correspond to the user’s values and needs. Her main strengths lie in conducting user research, collaboration of activities inside the team and prototyping skills. Her main weakness is the attention to the details which sometimes prevent to see the bigger picture, which she is trying to work on. She is interested to learn new prototyping tools, acquire some programing skills and practice new UX research methods.
+
+# 6. SCORE Analysis
+
+**Strengths within the team**
+* The team MuseUmX is very diverse time and in a complex has a set of versatile skills. Elena, Emma and Zhijiang are at their final semesters so they have experience in designing a lot of projects based on University courses. Apart from that, Elena has industry experience in project management and strong coding skills, Zhijiang has education in Arts and Emma used to work in marketing, so she has strong user research skills. Chuike has experience being a multimedia engineer designing system layouts for university audience and brings her organizational skills to the project as well. 
+
+* Team values feedback from stakeholders and do not change it without justification from that side, to make sure that provided design solution will be appropriate. 
+
+* The chosen domain is pretty accessible, that means it is easy to get feedback from the main stakeholders and to evaluate a design.
+
+* Everyone has a particular passion to this design, so all team members are passionate about this project. 
+Strengths around the project concept
+
+* The team has completed thorough background research covered the domain space from all possible sides. They analysed insights gathered from interviews with users and experts, existing solutions and observations. 
+* At the stage of concept ideation, the team has created a few concepts that indicates creativity and open-minded approach to the domain.
+* The chosen domain is pretty accessible, that means it is easy to get a feedback from main stakeholders and to evaluate a design.
+
+**Challenges within the team**
+Talking about possible pitfalls regarding the team work, there can be identified a few of them:
+* Team diversity - although it is a strength, the team should not forget that cultural background has some specific considerations that may affect the dynamics and effectiveness of the group work. To set some rules the team has created Team Charter where they established ground points for group work. 
+
+* Business depending on other assignments - every team member has his own schedule with different courses, and sometimes deadlines for this course may be the on the same day with other course. That may affect the quality and speed of somebody’s work. 
+
+*  Not being at the same page - sometimes when everyone is responsible for specific part of the project - he does not know other updates, so he cannot be on the same page with others. Having said that, communication within a team is crucial for success in this project. 
+
+**Challenge around project**
+So far, the most challenging thing is that our most concepts are lacking social characteristics.
+Our original idea is to create a  device which can enhance spectators’ connection with artwork. In past brainstorm section we focused on how to make our concept more  creative and connected. As a  result of this , social value is ignored in our design concept.
+Also, due to the natural characteristic of the museum, it is relatively hard to put social characteristic here. This because the main function of museum is for education and research, which require concentration and  quietness.  Technology might be a distraction for certain users to achieve their goals.
+
+We have generated enough cool ideas so far. In the following  week ,the priority would be how to add more social characteristics on these concepts. For achieving that, the workshop and other related methods would be adopted  for collecting their social  behaviours and preferences.  By knowing these insights, We might find  a balance among connection , social and mobile.
+Meanwhile, our concepts  and target audience will be narrowed down. The concept will target more precise community. It is impossible for this project to cover all spectators in museum.  as long as there are some people feel connected and build a social connections with others , that means it is a successful project.
+
+**Options**
+One of the potential risks would be technical issues, because all of our team-members are major in interaction design. Our programming skills are not compelling,  but all concepts are quite innovative which acquire a lot of technical skills. That would be a heavy load for each of us. We have to learn and practice a lot in a limited time.Thus, we will simplify our concepts by 
+analysing user’s feedback with prototype tools. Prototype tools, such as XD, is quite time efficient to achieve certain important functions, although it is not dynamic enough. By knowing user’s feedback ,we can quickly change our design and iterate that again. As a result of this we will get more time to learn technical skills for building  final dynamic prototype. In addition, a lot of functions have been discarded by iterating previous prototypes. We only  have to build the most important functions and features for users. A simple but useful system would both benefit for our team and audience.
+
+**Responses**
+Being at an early stage of the design process, the team is considering to get a mostly positive feedback. However, team understands that their solution might not be the perfect ones and may not satisfy everyone’s needs. So the team ready to critique as well and looking forward to learn from it, because critique is a valuable tool for improvement and growth.
+For instance, museum experts can say that they do not see the point in this design, because it would require an additional effort from their side. 
+Users might not like the application, because the content and fact information can be different. For example: the museum changes the exhibition but forgets to update information on the application. 
+Depending on the chosen concept:
+* users may not follow the instructions provided for better interaction and they may leave inappropriate input. 
+* people with dissabilities may blame the discrimination in interaction. 
+* artists may not like a concept and refuse to collaborate. 
+
+# References
+
+Atkins, L. (2009). Digital technologies and the museum experience: Handheld guides and other media. Science Education, 93(6), 1149-1151. doi: 10.1002/sce.20355
+
+Brida, J., Dalle Nogare, C., & Scuderi, R. (2015). Frequency of museum attendance: motivation matters. Journal Of Cultural Economics, 40(3), 261-283. doi: 10.1007/s10824-015-9254-5
+
+Chronis, A. (2005). Our Byzantine heritage: consumption of the past and its experiential benefits. Journal Of Consumer Marketing, 22(4), 213-222. doi: 10.1108/07363760510605326
+
+Ciolfi, L., & McLoughlin, M. (2012, October). Designing for meaningful visitor engagement at a living history museum. In Proceedings of the 7th Nordic Conference on Human-Computer Interaction: Making Sense Through Design (pp. 69-78). ACM.
+
+Fosh, L., Benford, S., Reeves, S., & Koleva, B. (2014, April). Gifting personal interpretations in galleries. In Proceedings of the SIGCHI conference on human factors in computing systems (pp. 625-634). ACM.
+
+Heath, C., & Vom Lehn, D. (2004). Configuring Reception: (Dis-) Regarding the ‘Spectator’ in Museums and Galleries. Theory, Culture & Society, 21(6), 43-65.
+
+Inscho, J. (2017). How the Oakland Museum of California Blew My Mind (and Captured My Heart). Medium. Retrieved from: [https://medium.com/@jinscho/how-the-oakland-museum-of-california-blew-my-mind-and-captured-my-heart-d165ab54515b]
+Koushik, M., Lee, E., Pieroni, L., Sun, E., & Yeh, C. (2010). Re-envisioning the Museum Experience: Combining New Technology with Social-Networking. Lecture Notes in Computer Science, LNCS-6243, 248-253.
+Lanir, J., Wecker, A. J., Kuflik, T., & Felberbaum, Y. (2016). Shared mobile displays: An exploratory study of their use in a museum setting. Personal and Ubiquitous Computing, 20(4), 635–651. https://doi.org/10.1007/s00779-016-0931-y
+
+Li, R., & Liew, A. (2015). An interactive user interface prototype design for enhancing on-site museum and art gallery experience through digital technology. Museum Management And Curatorship, 30(3), 208-229. doi: 10.1080/09647775.2015.1042509
+
+Macdonald, (2018). Meet CarnegieBot at AAM! Medium. Retrieved from: [https://studio.carnegiemuseums.org/meet-carnegiebot-at-aam-d3cef28720aa]
+
+Pallud, J. (2017). Impact of interactive technologies on stimulating learning experiences in a museum. Information & Management, 54(4), 465-478. doi: 10.1016/j.im.2016.10.004
+
+Ticknor,S.(2017).Introducing Dawn Chorus. Medium. Retrieved from: [https://studio.carnegiemuseums.org/dawn-chorus-ec5d2a25df7a]
+
+Ticknor, S. (2017). Evaluating Dawn Chorus. Medium. Retrieved from: 
+https://studio.carnegiemuseums.org/evaluating-dawn-chorus-48b82e051967
+
+Ticknor, S. (2019). Back from vacation. Medium. Retrieved from: 
+[https://studio.carnegiemuseums.org/back-from-vacation-ecfe581ca4a5]
+
+Vom Lehn, D., Heath, C., & Hindmarsh, J. (2001). Exhibiting interaction: Conduct and collaboration in museums and galleries. Symbolic interaction, 24(2), 189-216.
