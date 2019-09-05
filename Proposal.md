@@ -119,15 +119,16 @@ Results of evaluation have shown that half of users installed it from the museum
 ![Picture 2](https://user-images.githubusercontent.com/54301507/64339549-aca04f80-d027-11e9-9c90-232833d8c3a0.png)
 
 3. **Jeffrey Inscho in the Oakland Museum in California, 2017 (Inscho, 2017)** - Although this example is not mobile, it is still a social solution. Here museum provokes a discussion between guests on the event that happened more than 200 years ago. The presented solution is very accessible, it does not require anything specific for participation (like installing an app), it's anonymous and everyone still can see it. The author of that article admired by museum’s approach to be for community. Another example that he noticed was a question about how they would fix a system related to a political situation. As it can be seen here, the museum dedicated a whole wall for the discussion, that means it is important and in demand between visitors.  
+
 ![Pictur3](https://user-images.githubusercontent.com/54301507/64339556-af9b4000-d027-11e9-8025-a6785eff58a6.png)
+
 One more example from that museum was listening station where visitors could listen to conversations of other real visitors about their impressions and other interesting discussions. 
-On the example below is captured a wall about people who were born in california. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left hand side. By doing this museum provides visitors with an opportunity to leave their own landmark and through this makes them feel more connected as well. 
+On the example below is captured a wall about people who were born in california. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left hand side. By doing this museum provides visitors with an opportunity to leave their own landmark and through this makes them feel more connected as well.
+ 
 ![Picture 4](https://user-images.githubusercontent.com/54301507/64339562-b0cc6d00-d027-11e9-9262-8b0c0c14182c.png)
 
 4. **Google Arts and Culture** - This mobile application differs from mentioned above because it is much more functional and works perfectly well. Moreover, it is free and not focused on the specific museum. The account application is linked to Google account so user can save liked materials. The application provides with function of visiting a museum through 3D projection; have articles about specific collections or artefacts, artists, high-quality pictures of artefacts; AR-option to see an object in a real size through your device; function to take a selfie and find matches with various portraits. 
-![Picture 5](https://user-images.githubusercontent.com/54301507/64339566-b32ec700-d027-11e9-82a9-f55072dc6fa0.png)
-![Picture 6](https://user-images.githubusercontent.com/54301507/64339571-b5912100-d027-11e9-9847-11f222aae9ec.png)
-![Picture 7](https://user-images.githubusercontent.com/54301507/64339572-b5912100-d027-11e9-97b3-d639e62f1488.png)
+![emma-01](https://user-images.githubusercontent.com/54301507/64344962-ce530400-d032-11e9-85d0-48d3e64ef836.png)
 
 5. **Museum APP** - Apart from mentioned above options, the team searched for other similar mobile applications on Apple Store. On 04/09/2018 by searching the keyword “museum” were found 11 applications: Metropolitan Museum of Art, Australian Museum, National Museum of Singapore, Americcan Museum of Nat History, MomA Audio, Guggenheim Museum Guide, The O, British Museum Visitor Guide, Louvre Museum Visitor Guide, Hermitage Museum. All of them were designed for the specific museum to enhance the experience of visitors and make the information more accessible. Between all of these 11 apps, only 2 was actually showing at least some of collection artefacts providing with the additional information about object (text, pictures and audio), whereas others required additional activations or haven’t worked properly at all. Only one app have the function of “liking” the artefacts so the system put it in a special folder. 
 
@@ -157,7 +158,8 @@ Users get to stream and tour exhibits/ galleries together regardless of geograph
 As these were generated in a Brainstorm activity we then build on the concepts which resulted in the concept of a Social Network for Museum. The insights of round 1 interviews “It is clear that people value much the knowledge about the author, the inspiration behind and other details that could help understand the artefact better and be more connected.”does show that user experience is improved by having prior knowledge and connection to the artist or artwork before visiting the physical museum. The Social Network of Museums gives its users a space to share their thoughts of exhibitions as well as share in commenting on the art. This invites a discussion between two users. 
 
 The image below shows the rough work of arriving at this concept.
-![lena](https://user-images.githubusercontent.com/54301507/64340971-b8414580-d02a-11e9-8546-fb46b663ad86.jpeg)
+![lena](https://user-images.githubusercontent.com/54301507/64345265-605b0c80-d033-11e9-8363-4b9cf3805f7e.jpeg)
+
 
 Interactive Wall
 The display wall has sensors that detect hand motion in proximity to artwork displayed. When a motion is detected animated information appears on the wall. The information includes personal details of the artist surrounding their life at the time of the artwork.
@@ -166,7 +168,8 @@ The intention behind this concept is to provide the stimulus for discussions sur
 It was also observed that participants would first pay attention to individual pieces but this concept will also promote the discovery of the relationship of this artwork to other items displayed during the exhibit by mapping relationship displayed on the wall. 
 
 The image below shows the rough work of arriving at this concept.
-![f8caa64c-28de-43cc-9e21-1f4b4b502db5](https://user-images.githubusercontent.com/54301507/64341503-d6f40c00-d02b-11e9-8c23-55c9de4f26b4.jpg){:height="24px" width="48px"}
+
+
 
 **About the Artist (gadget)**
 This is a pocket-sized tangible technology that will be given (optional/ if they want it) to visitors upon entering the gallery. There are sockets allocated to each artwork and the gadget is pluggable to them. When the visitor plugs their gadget into the socket it presents background information about and stories surrounding the artwork (usually the artists intention behind the piece. The intention behind this concept create a connection between the artwork and visitor to the exhibition as one interviewee (round two interview insights) puts it very well when he visited QAGOMA with his friend and they didn’t understand an aboriginal piece and explains that there is something missing that doesn’t allow them to interpret the artwork. He described it as a gap between them and the artwork, because they did not know the author. He continued that knowing the author will give him some insight to the intended meaning behind the artwork he is exploring. Also based on the study of shared mobile display for this space (Lanir, Wecker, Kuflik, & Felberbaum, 2016) does indicate that a shared larger display does motivate group cohesion, should everyone participate in a collective tour of the exhibition.
@@ -198,5 +201,4 @@ Interact with surrounding environment
 Our design will be located in the museum, visitors can participate in this cultural space.
 
 # 4. Plan of Work
-<img width="409" alt="Screen Shot 2019-09-05 at 9 53 20 pm" src="https://user-images.githubusercontent.com/54301507/64339583-b7f37b00-d027-11e9-8023-d90fc539ffd5.png">
-
+<img width="800" alt="Screen Shot 2019-09-05 at 9 53 20 pm" src="https://user-images.githubusercontent.com/54301507/64339583-b7f37b00-d027-11e9-8023-d90fc539ffd5.png">
