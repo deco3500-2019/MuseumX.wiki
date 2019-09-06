@@ -103,6 +103,9 @@ Group visitors prefer to share their idea towards the artworks with their compan
 
 Overall, we gain some useful strategy from field observation. In this exhibition, the curator redisplays the objects which existed in the painting. We are not sure what’s the intention of that, but it can be a storytelling method to build an environment of “reality”. The spectators can view the scene that the artists also viewed while painting.
 
+![](https://drive.google.com/drive/folders/1RYHlBfNSjH2-c8Qt0-6YtY7UGsHF8_lw)
+![](https://drive.google.com/drive/folders/1RYHlBfNSjH2-c8Qt0-6YtY7UGsHF8_lw)
+
 ## 2.4 Insights from existing solutions in the museum
 As part of the background research, the team has also run analysis of existing solutions. The team was specifically looking for solutions that are:
 * to some extent have social & mobile aspects, 
