@@ -29,12 +29,13 @@ Additionally, it is said that the personal experience of the spectator does not 
 
 ## 2.3 Contextual Inquiry
 ### 2.3.1 Interview round1
-The first round of interview was held to test the hypothesis and to touch the basis of the chosen domain. Starting from general idea to improve visitor’s experience in museums the team decided to ask visitors about their motivation to go to museums and their experience overall, moreover team wanted to get feedback from the museum’s staff on what experience they want to provide to visitors, and what is the goal of an exhibition as well. Having this plan team tried to touch the domain from two opposite perspectives and hoped to find a gap between the user's experience and the final goal of any exhibition. 
-The team completed 4 interviews with people who can be identified as people who love going to museums and have multiple experiences in that, and also 1 interview with the museum expert from UQ Art Museum. The demographics between visitors was as following:
+The first round of interview was held to test the hypothesis and to touch the basis of the chosen domain. Starting from general idea to improve visitor's experience in museums the team decided to ask visitors about their motivation to go to museums and their experience overall, moreover team wanted to get feedback from the museum's staff on what experience they want to provide to visitors, and what is the goal of an exhibition as well. Having this plan, the team tried to touch the domain from two opposite perspectives and hoped to find a gap between the user's experience and the final goal of any exhibition. 
+The team completed four interviews with people who can be identified as people who love going to museums and have multiple experiences in that, and also one interview with the museum expert from UQ Art Museum. The demographics between visitors was as following:
+
 1. Female IT student, 31 years old
   2. Female Ph.D. candidate in the History of Art, 32 years old
   3. Female international student ，24 years old
-  4. Female registered nurse, 73 
+  4. Female registered nurse, 73 years old
 
 Following questions were prepared for the interviews with visitors:
 1. Do you like to visit museums?
@@ -46,24 +47,30 @@ Following questions were prepared for the interviews with visitors:
   7. Tell me about the most boring experience/exhibition you attended? Why was it boring?
   8. Is there something you wish to have in museums?
 
-The first three questions were introductory, to help get started and place the conversation in the context of the museums, to help interviewees remember their experience. The next questions were specifically about museums and here participants gave more extended replies. 
-The first insight from the interviews with visitors was about visiting the museum: 3 participants stated they visit museums during traveling and two added to that that while they are at home they visit museums more rare, only if t is a special exhibition, that allows the team to conclude that people go to exhibition only once. All participants visit art museums and some of them love archeological and historical ones. 
-The next insight was about what participants usually look for in exhibitions and 2 stated that they like to read the stories behind and to get a sense of history as well. It is important to know some details about the author, the inspiration behind and other details that could help understand the artifact better and be more connected.
-Answering the question what do they like the most in museums, some of them remembered their personal highlights, amongst those, were knowing something new, knowing the details of artists lives, observing other visitors and listening to their conversations of the exhibition is favorite. 
-Another question was about the most interesting experience so far. The team tried to identify some highlights that people remember and take away with them even after the exhibition. Part of the participants noted the most interesting for them was an experience where they were able to know more about the artist, whereas other part said they liked the moment when they feel connected with an object and experienced new activity, something that you cannot get in your real life.
-Regarding the most boring experience, majority of the participants could not remember it, explaining that you don’t usually remember boring stuff. But one participant noted that they easily get bored if the topic is about War and information is presented in specific definitions. Another participant noted that he did not like when other visitors were so noisy that he could not actually enjoy and had to leave after 10 mins, regretting that he paid a lot for that. 
-2 interviewees also noted that when you go to the exhibition the first time - it is never boring, it rather would be boring if go there again, because the content is still the same.
-Regarding wishes, 2 participants stated they would like to have more interaction - like something to touch on or activities that allow you to experience presented times. Another thing that information should be presented in an interesting way and museums should have more magnets what visitors can take as souvenirs so they will have a piece of that art with them. 
-After running these interviews with visitors the team analyzed that b identified 2 types of visitors: 
-1. People who are in art and objects themselves. They are always interested in all details, artists background and story behind; Age group of these participants is 31 and 73, but the first one has done Ph.D. in history so they can have a special interest in art. 
-2. People who consider the museum as more like an activity that you cannot experience in your everyday life. These group also mentioned in their responses aspect of others and possible interaction. The occupation of this group are students and they are considered as a younger audience without special interest in art. 
+The first three questions were introductory, to help get started and place the conversation in the context of the museums, to help interviewees remember their experience. The next questions were specifically about museums, and here participants gave more extended replies. 
 
-From the interview with the expert, the team had a lot of interesting insights, allowing to know the process behind the curtains. The museum expert was asked about one of the most interesting exhibitions that he had run so far, and she talked about exhibition that the museum had to repeat because it was very popular. That exhibition was about childhood and daily life people who lived around 40 years ago ith artifacts from that time. It was very successful between families. Some of the fathers were especially interested in that and after they came again with their children to show them how they used to live and what games they played. There was not only objects that you cannot touch, the museum showcased real toys from that time allowing visitors to get a real experience. So fathers really loved that they could demonstrate it to their children and interact with it, to have a so-called “shared experience”. This insight showed the importance of providing context for interactions between visitors. The expert highlighted that it is important to provide something that would provoke people’s memories or personal feelings, to ask them to impress their own interpretation or to make them see their reflection in the art.
-Answering the main question about what experience they usually try to provide to visitors the expert said the main thing is to tell the story behind with details, people’s motivations and other interesting details that could help them understand.
-To be a successful exhibition has to have something to interact with, or be well established and promoted. As an example, she said about workshops from artist. 
-Surprisingly it turned out that usually in the museum teams no special position who would be required for visitor’s experience. There is a team of curators, project managers, digital people, marketers, and people who are responsible for catalogs.  
-Talking about a personal experience the museum expert noted that she doesn't like to read too much information, sometimes visitors are overwhelmed by it. Especially if it is presented in a boring way. She noted that content for children is way more interesting rather than long descriptions. 
-Also, she mentioned the usage of special devices in museums that allow users to have more personal experience visiting museums. Those devices provide with additional information about object, artist, video and other relevant information. Visitors can save it and send it to their email to have a chance to read about it later on. 
+The first insight from the interviews with visitors was about visiting the museum: 3 participants stated they usually visit museums during travels and two added to that that while they are at home, they visit museums more rare, only if it is a special exhibition. That allows the team to conclude that people go to the exhibition only once and knowing that they have a possibility to visit the museum any day make them less inclined to visit it. All participants visit art museums, and some of them love archeological and historical ones. 
+
+The next insight was about what participants usually look for in exhibitions, and two stated that they like to read the stories behind and to get a sense of history as well. It is clear that people value much the knowledge about the author, the inspiration behind and other details that could help understand the artefact better and be more connected. Answering the question of what do they like the most in museums, some of them remembered their highlights. Amongst those were knowing something new, knowing the details of artists lives, observing other visitors and listening to their conversations of others at the exhibition. 
+
+Another question was about the most interesting experience so far. The team tried to identify some highlights that people remember and take away with them even after the exhibition. Part of the participants noted the most interesting for them was an experience where they were able to know more about the artist, whereas other part said they liked the moment when they feel connected with an object and experienced new activity, something that you cannot get in your real life.
+
+Regarding the most boring experience, majority of the participants could not remember explaining that they do not usually remember boring staff. However, one participant noted that they quickly get bored if the topic is about War and information was presented in specific definitions. Another participant noted that he did not like when other visitors were so noisy that he could not enjoy and had to leave after 10 mins, regretting that he paid a lot for that. 
+
+Two interviewees also noted that when they go to the exhibition the first time - it is never boring, it rather would be boring if they would go there again, because the content is still the same.
+Regarding wishes, 2 participants stated they would like to have more interaction - like something to touch on or activities that allow them to experience presented times. Another thing that information should be presented in an interesting way and museums should have more magnets what visitors can take as souvenirs so they will have a piece of that art with them. 
+After running these interviews with visitors, the team analysed and identified two types of visitors: 
+ 
+1. People who are in art and objects themselves. They are always interested in all details, artists background and story behind; Age group of these participants is 31 and 73, but the first one has done PhD in history so they can have a particular interest in art. 
+
+2. People who consider museum as more like an activity that you cannot experience in your everyday life. These group also mentioned in their responses aspect of others and possible interaction. The occupation of this group are students, and they are considered as a younger audience without a particular interest in art. 
+
+From the interview with the expert, the team had a lot of exciting insights, allowing them to know the process behind the curtains. The museum expert was asked about one of the most interesting exhibitions that he had run so far, and she talked about the exhibition that the museum had to repeat because it was very popular. That exhibition was about the history of computer games for the last 40 years. It was very successful between families. It was said, that people returned to the exhibition again with their children to show them how they used to live and what games they played. There was not only objects that you cannot touch; the museum showcased real toys from that time, allowing visitors to get a real experience. So fathers loved that they could demonstrate it to their children and interact with it, to have a so-called "shared experience". This insight showed the importance of providing context for interactions between visitors. Additionally, the expert highlighted "... when you find some reflection of yourself is what people getting interested in …". This particularly emphasises that it is highly important for the visitors to see some correlation between a piece of art and themselves, to have something that evokes feelings or memories or allows them to leave something that will have a personal significance.
+
+Answering the main question about what experience they usually try to provide to visitors the expert said the main thing is to tell the story behind with details, people's motivations and other interesting details that could help them understand. To be successful, an exhibition has to have something to interact with or be well established and promoted. As an example, she said about workshops from the artist. Surprisingly it turned out that usually in the museum teams no particular position who would be required for visitor's experience. There is a team of curators, project managers, digital people, marketers and people who are responsible for catalogues.  
+
+Talking about a personal experience, the museum expert noted that she doesn't like to read too much information, sometimes visitors are overwhelmed by it. 
+
 
 ### 2.3.2 interview round 2
 The second round of the semi-structured interview was conducted at the Queensland Art Gallery during the weekend afternoon. The goal of this round of the interview was to get an understanding of visitors' experience in the art museum both individual or in the group, whether they felt a connection to the artworks, and identify further their needs in this context. The team did an interview with 4 participants who have already visited the museum. Two participants had an individual experience in the museum: the men, who is an artist and studied art, around 40 years old, a woman around 60 years old who arrived in Brisbane with the group but preferred to make observations on her own. Two other participants, around 25 years old, visited the museum together. Following questions were prepared for the interviews:
@@ -110,33 +117,140 @@ As part of the background research, the team has also run analysis of existing s
 * make visitors feel connected to the exhibition, 
 * help visitors to understand the story behind. 
 
-1. **Dawn Chorus** - “a museum-based alarm clock app investigating the concept of “museum as a utility” (Ticknor, 2017). The Carnegie Museum of Pittsburgh team had a goal to create an app that people would use in their everyday life so it would promote the museum’s conservation efforts. For the concept were chosen an alarm that will sound as “dawn chorus”. In the app itself, users are able to read about each bird, see additional pictures and listen to its song.
-Within a month app downloaded 35 000 of users and it has attracted special interest amongst society (Ticknor, 2017). 5% of users were using it on a daily base. One of the developers compared these statistics with other museum apps from Carnegie Museum and it turned out that people did not use them after visiting a museum since there was no context and point for that anymore. 
+1. **Dawn Chorus** - "a museum-based alarm clock app investigating the concept of "museum as utility" (Ticknor, 2017). The Carnegie Museum of Pittsburgh team had a goal to create an app that people would use in their everyday life so it would promote museum's conservation efforts. For the concept were chosen alarm that will sound as "dawn chorus". In the app itself, users can read about each bird, see additional pictures and listen to its song.
+Within a month app downloaded 35 000 of users, and it has attracted particular interest amongst society (Ticknor, 2017). 5% of users were using it on a daily base. One of the developers compared these statistics with other museum apps from Carnegie Museum, and it turned out that people did not use them after visiting a museum since there was no context and point for that anymore. 
+
 ![Picture 1](https://user-images.githubusercontent.com/54301507/64318607-cb89ec00-cffd-11e9-9177-208b4378921c.png)
+<p align = "center">Figure 1.Screenshots from the Dawn Chorus mobile application (Ticknor, 2017).</p>
 
-2. **Andy Carnegie Chatbot** - the same museum developed a chatbot for their users. Knowing from previous experience that people will delete museum app after visiting a museum because there was no context in using that anymore, they decided to create a chatbot based on Facebook messenger that would support the Summer Adventure Program with multiple events. The aim of the design was to provide visitors with engaging and interactive activities like trivia, polls, scavenger hunts and special stamps that could be collected by visiting a special event (Ticknor, 2019). The final goal of the app was to support the experience of visiting a museum in a new format and also continue interaction through listed above activities to keep visitors engaged with the museum (Macdonald, 2018). 
-Results of evaluation have shown that half of the users installed it from the museum sign and another half through internet digital channels. The chatbot was accessible from any place so users could interact with it at any time. The results from a pilot in 2018 were successful and museum repeated that experience in 2019.
-![Picture 2](https://user-images.githubusercontent.com/54301507/64339549-aca04f80-d027-11e9-9c90-232833d8c3a0.png)
+While this application seems quite popular in comparison with other mobile applications for museums, it lacks the social aspect. Also, this solution does not have enough informative content and interactive elements. 
 
-3. **Jeffrey Inscho in the Oakland Museum in California, 2017 (Inscho, 2017)** - Although this example is not mobile, it is still a social solution. Here museum provokes a discussion between guests on the event that happened more than 200 years ago. The presented solution is very accessible, it does not require anything specific for participation (like installing an app), it's anonymous and everyone still can see it. The author of that article admired by museum’s approach to be for the community. Another example that he noticed was a question about how they would fix a system related to a political situation. As it can be seen here, the museum dedicated a whole wall for the discussion, that means it is important and in-demand between visitors.  
+2. **Andy Carnegie Chatbot** - the same museum developed a chatbot for their users. Knowing from previous experience that people will delete museum app after visiting a museum because there was no context in using that anymore, they decided to create a chatbot based on Facebook messenger that would support the Summer Adventure Program with multiple events. The aim of the design was to provide visitors with engaging and interactive activities like trivia, polls, scavenger hunts and unique stamps that could be collected by visiting a special event (Ticknor, 2019). The final goal of the app was to support the experience of visiting a museum in a new format and also continue interaction through listed above activities to keep visitors engaged with the museum (Macdonald, 2018). 
+Results of evaluation have shown that half of the users installed it from the museum sign and another half through internet digital channels. The chatbot was accessible from any place so users could interact with it at any time. The results from the pilot launch in 2018 were successful, and museum repeated that experience in 2019.
 
-![3-01](https://user-images.githubusercontent.com/54301507/64346193-08bda080-d035-11e9-90c1-351f2be41897.png)
+<p align = "center"><img width="368" alt="Screen Shot 2019-09-06 at 2 16 55 pm" src="https://user-images.githubusercontent.com/54301507/64400766-013bdd00-d0b1-11e9-8d10-fb5d4fbc22cf.png"></p>
+<p align = "center">Figure 2. Visuals of Andy Carnegie Chatbot (Macdonald, 2018).</P>
+
+3. This picture was made by Jeffrey Inscho in the Oakland Museum in California, 2017 (Inscho, 2017). Although this example is not mobile, it is still a social solution. 
+
+
+<p align = "center"><img src="https://user-images.githubusercontent.com/54301507/64339549-aca04f80-d027-11e9-9c90-232833d8c3a0.png"></p>
+<p align = "center">Figure 3. Photo of the wall with discussion from the Oakland Museum (Inscho, 2017).</p>
+
+Here museum provokes a discussion between guests on the event that happened more than 200 years ago. The presented solution is very accessible, it does not require anything specific for participation (like installing an app), it is anonymous, and everyone still can see it. The author of that article admired by museum's approach to be there for the community. Another example that he noticed was a question about how they would fix a system related to a political situation. As it can be seen here, the museum dedicated a whole wall for the discussion, that means it is important and in-demand between visitors.  
+
+
+<p align = "center"><img width="614" alt="Screen Shot 2019-09-06 at 3 00 25 pm" src="https://user-images.githubusercontent.com/54301507/64402135-1582d880-d0b7-11e9-8c1a-a577e24e2bc7.png"></p>
+<p align="centre">Figure 4. Photo of the wall with a discussion about work program in the USA from Oakland Museum (Inscho, 2017).</p>
 
 One more example from that museum was listening station where visitors could listen to conversations of other real visitors about their impressions and other interesting discussions. 
-On the example below is captured a wall about people who were born in California. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left-hand side. By doing this museum provides visitors with an opportunity to leave their own landmark and through this makes them feel more connected as well.
+On the example below is captured a wall about people who were born in California. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left-hand side. By doing this museum provides visitors with an opportunity to leave their landmark and through this makes them feel more connected as well. 
+
  
-![4-01](https://user-images.githubusercontent.com/54301507/64346357-52a68680-d035-11e9-9def-270244a335d9.png)
+<p align="center"><img width="200" height="300" alt="Screen Shot 2019-09-06 at 3 00 50 pm" src="https://user-images.githubusercontent.com/54301507/64402143-1f0c4080-d0b7-11e9-8901-4b9a20f0e946.png"><p>
+<p align="center">Figure 5. Photo of the wall with visitor portraits from the Oakland Museum (Inscho, 2017).</p>
 
-4. **Google Arts and Culture** - This mobile application differs from mentioned above because it is much more functional and works perfectly well. Moreover, it is free and not focused on the specific museum. The account application is linked to Google account so the user can save liked materials. The application provides with the function of visiting a museum through 3D projection; have articles about specific collections or artifacts, artists, high-quality pictures of artifacts; AR-option to see an object in a real size through your device; function to take a selfie and find matches with various portraits. 
-![emma-01](https://user-images.githubusercontent.com/54301507/64344962-ce530400-d032-11e9-85d0-48d3e64ef836.png)
+4. **Google Arts and Culture** - This mobile application differs from mentioned above because it is much more functional and works perfectly well. Moreover, it is free and not focused on the specific museum. The account application is linked to Google account so that the user can save liked materials. The application provides with the function of visiting a museum through 3D projection; have articles about specific collections or artefacts, artists, high-quality pictures of artefacts; AR-option to see an object in a real size through a device; function to take a selfie and find matches with various portraits. 
 
-5. **Museum APP** - Apart from the mentioned above options, the team searched for other similar mobile applications on the Apple Store. On 04/09/2018 by searching the keyword “museum” were found 11 applications: Metropolitan Museum of Art, Australian Museum, National Museum of Singapore, American Museum of Nat History, MoMA Audio, Guggenheim Museum Guide, The O, British Museum Visitor Guide, Louvre Museum Visitor Guide, Hermitage Museum. All of them were designed for the specific museum to enhance the experience of visitors and make the information more accessible. Between all of these 11 apps, only 2 was actually showing at least some of collection artifacts providing with the additional information about the object (text, pictures, and audio), whereas others required additional activations or haven’t worked properly at all. Only one app has the function of “liking” the artifacts so the system put it in a special folder. 
+<p align="center"><img width="701" alt="Screen Shot 2019-09-06 at 3 01 03 pm" src="https://user-images.githubusercontent.com/54301507/64402148-26334e80-d0b7-11e9-9590-83c3908470fc.png"><p>
+<p align="center">Figures 6-8. Screenshots from Google Arts and Culture mobile app. </p>
 
-6. **Bunratty Folk Park** - Ciolfi and McLoughlin (2002) represented their research at an open-air living history museum where they tried to deliver meaningful experience, support personal engagement and promote connections between the museum and visitor. In their research they argue that promotion of the deep connections can be achieved not only by providing a required content regarding exhibits, but also allowing visitors actively contribute in what they see, “encouraging personal responses in their activities, and characterizing their visit by elements of personal Involvement.” In their research, they identify that visitors found it hard to connect to the objects they see into the people who could have lived there and their lives. At the same time, they realized that some visitors can have really strong memories from their past which allow them to be sensorially and emotionally connected. Their  “Reminisce” prototype consisted of several elements: 1) mobile phone application that triggered short audio snippets of character recording of the specific places, and that allowed users to save their own comments, memories, and reactions; 2) digital tokens that were collected in each location with specific design (even smell) which provided guidance where next memory of the museum, and provided a means to listen to memories of other people, and which users could bring at home; 3) a web portal where visitors could see the map of their visit with all the content they collected and recorded. 
+5. Apart from the mentioned above options, the team searched for other similar mobile applications on Apple Store. On 04/09/2018 by searching the keyword "museum" were found 11 applications: the Metropolitan Museum of Art, Australian Museum, National Museum of Singapore, American Museum of Nat History, MoMA Audio, Guggenheim Museum Guide, The O, British Museum Visitor Guide, Louvre Museum Visitor Guide, Hermitage Museum. All of them were designed for the specific museum to enhance the experience of visitors and make the information more accessible. Between all of these 11 apps, only two was showing at least some of collection artefacts providing with the additional information about an object (text, pictures and audio), whereas others required additional activations or have not worked properly at all. Only one app has the function of "liking" the artefacts, so the system put it in a special folder. 
 
-Their findings showed that visitors we charmed by listening to recordings of characters and memories being recorded, and these triggered even some conversations between strangers. The prototype triggered memories of the family members, promoted discussions between them. Additionally, visitors evoked “rich sensory relationships to some of the tangible objects” and that people valued them as a physical reminder of their interaction in a museum.  It was also shown that people wanted to access the portal after their visit and to show relative memories that have been recorded. Although the project was created for the living history museum which context can be different from the art museums, this project provides a valuable insight how memories, comments or reflections of other people can trigger social interaction and promote individual connection to space. It also shows that allowing people to generate their own content making the space personally significant for the users. While the project showed its success, there still can be some space for improvements. The fact that visitors can listen and record memories by the personal mobile phone make this experience more individual restricting others who are in the group to hear and discuss the same information.
 
-# Design Opportunity / Concept 
+
+6. **Bunratty Folk Park** - Ciolfi and McLoughlin (2002) Ciolfi and McLoughlin (2002) represented their research at an open-air living history museum where they tried to deliver meaningful experience, personal support engagement and promote connections between the museum and visitor. In their research, they argue that promotion of the deep connections can be achieved not only by providing a required content regarding exhibits, but also allowing visitors actively contribute in what they see, "encouraging personal responses in their activities, and characterizing their visit by elements of personal Involvement." In their research, they identify that visitors found it hard to connect to the objects they see into the people who could have lived there and their lives. At the same time, they realized that some visitors can have a really strong memories from their past, which allow them to be sensorially and emotionally connected. Their **"Reminisce"** prototype consisted of several elements: 1) mobile phone application that triggered short audio snippets of character recording of the specific places, and that allowed users to save their own comments, memories and reactions; 2) digital tokens that were collected in each location with specific design (even smell) which provided guidance where next memory of the museum, and provided a means to listen to memories of other people, and which users could bring at home; 3) a web portal where visitors could see the map of their visit with all the content they collected and recorded. 
+
+Their findings showed that visitors we charmed by listening to recordings of characters and memories being recorded, and these triggered even some conversations between strangers. The prototype triggered memories of the family members, promoted discussions between them. Additionally, visitors evoked "rich sensory relationships to some of the tangible objects" and that people valued them as a physical reminder of their interaction in a museum. It was also shown that people wanted to access the portal after their visit and to show relative memories that have been recorded. Although the project was created for the living history museum which context can be different from the art museums, this project provides valuable insights how memories, comments or reflections of other people can trigger social interaction and promote individual connection to space. It also shows that allowing people to generate their content making the space personally significant for the users. While the project showed its success, there still can be some space for improvements. The fact that visitors can listen and record memories by the personal mobile phone make this experience more individual restricting others who are in the group to hear and discuss the same information. 
+
+## 2.4.5 Critique of existing solutions
+Having mentioned 5 different solutions and options to the current domain space, the team has identified strengths and weaknesses of each of them regarding the concept of Social and Mobile aspect. 
+
+**1. Dawn Chorus** - this application looks very successful in terms of developers goal. As it was examined in its evaluation, 5% of users continued using it throughout the first month on a daily basis that shows people’s interest in this kind of applications. 
+
+Strengths:
+
+* Very simple to use because perform only one main function; 
+* Attractive for people; 
+* Helps users to achieve their daily needs and at the same time saves the museum context; 
+* Mobile; 
+
+Weakness:
+
+* Does not have social context.
+
+**2. Andy Carnegie Chatbot** - this application showed more engagement with users because the interaction was based on the conversation. Chatbot itself also had a lot of interactive activities and gamification moments. 
+
+Strengths:
+
+* Convenient for users - no need to install a new application, learn how to use it, always in their phone;
+* Mobile;
+* Full of interactive activities with gamification that keep the level of engagement throughout summer program and help to understand the topic (like poll or trivia features);
+
+Weaknesses:
+
+* Does not have social context, however users could share their results on Facebook.
+
+**3. Examples from Oakland Museum** - those examples are amazing by its simplenes. As it can be seen - it was popular amongst visitors and they interacted with that That means people need a context to impress their emotions and have a discussion around exhibition or important topics that were highlighted there.
+ 
+Strengths:
+
+* Easy to install;
+* No need to learn how to use;
+* Open and accessible for everyone - no need to register or install application, you can read on the go;
+* Reading the discussion and comments from others visitor can understand the topic better;
+* Participation is not mandatory - you can just read messages of others.
+
+Weaknesses:
+
+* Not mobile, visitor has to be in place to read the messages;
+* Although it is social, it is still not enough to connect people together.
+
+**4. Google Arts and Culture** - this application does not based on any museum and the main goal is to make art close and accessible for everyone. The application has a lot of functionality and detailed description supported by visuals of the most famous art objects, helping users understand art and history behind. 
+
+Strengths:
+
+* Mobile;
+* Features like AR and match your face with famous portraits;
+* Content about the most famous art-objects - so it does not depend on the specific exhibition;
+* Map with nearby art objects; 
+* Have a button to share it with friends;
+*Linked to google account - so some visitors don’t need to register.
+
+Weaknesses:
+
+* If visitor does not have a Google account - he needs to register;
+* Does not support the social aspect - users cannot see who else liked the content;
+* Does not support comment function.
+
+**5. Other mobile applications** - as was mentioned above, most of them focused on the particular museum and provide users only with extended content.
+
+Strengths:
+
+* Mobile;
+* Users can read more about art-object or artist and understand the story behind;
+
+Weaknesses:
+
+* Do not have any interactive activities;
+* Content is limited by the museum collection;
+* Users cannot save or like the content;
+* It is unlikely that users will use it after they have visited a museum;
+* Do not support social aspect.
+
+**6. “Reminisce”** - the prototype from research run by Ciolfi and McLoughlin (2002) suported ar object through playing audio recordings of represented characters. As it was mentioned above, the technology was implemented for mobile phones. 
+
+Strengths:
+
+* No need to have a special app, prototype was based on a museum’s web-portal along with tangible tokens;
+* Interactive engagement that allowed users to participate in the process of re-creating a story making them feel more connected with characters;
+* Social aspect was covered by allowing everyone to participate and to create leave their landmark so others can hear it later on;
+
+Weaknesses:
+* Not mobile enough - visitors could interact with it only at the place, but the recordings were accessible from everywhere;
+* Not social enough - participants could not identify who made a specific recordings,, so they could not establish connections between each other. 
+
+# 3. Design Opportunity / Concept 
 ## 3.1 Specific Design opportunity & rationale
 This section looks at the specific though very different concepts the team has arrived on. These concepts are derived from initial domain research conducted, and a preliminary contextual inquiry including observations, interviews, and object inventory. The aim of these concepts we have suggested coincides with the overall aim of the project: motivating visitors connection to museum exhibitions particularly Art Galleries (note that museum exhibitions are not limited to a physical location). Some concepts will be mentioned briefly while the ones that are explored in greater depth are possible concepts for this project moving forward.
 
@@ -158,7 +272,8 @@ This is an online platform where users also browse exhibitions but the content s
 Users get to stream and tour exhibits/ galleries together regardless of geographical location. Users of this platform have the option of touring in single or multiplayer mode.
 
 **Social Network Museum**
-As these were generated in a Brainstorm activity we then build on the concepts which resulted in the concept of a Social Network for Museum. The insights of round 1 interviews “It is clear that people value much the knowledge about the author, the inspiration behind and other details that could help understand the artefact better and be more connected.”does show that user experience is improved by having prior knowledge and connection to the artist or artwork before visiting the physical museum. The Social Network of Museums gives its users a space to share their thoughts of exhibitions as well as share in commenting on the art. This invites a discussion between two users. 
+
+As these were generated in a Brainstorm activity we then build on the concepts which resulted in the concept of a *Social Network* for Museum. The insights of round 1 interviews “It is clear that people value much the knowledge about the author, the inspiration behind and other details that could help understand the artefact better and be more connected.”does show that user experience is improved by having prior knowledge and connection to the artist or artwork before visiting the physical museum. The Social Network of Museums gives its users a space to share their thoughts of exhibitions as well as share in commenting on the art. This invites a discussion between two users. 
 
 The image below shows the rough work of arriving at this concept.
 ![lena](https://user-images.githubusercontent.com/54301507/64345265-605b0c80-d033-11e9-8363-4b9cf3805f7e.jpeg)
@@ -183,7 +298,7 @@ Rather than focusing on exploring the author of a piece this concept looks at th
 
 **Reflection**
 
-We have realized the challenge of designing for social interaction among visitors who share a common interest in this environment. Going forward we will further explore the concept of Social Network for Museums.
+We have realized the challenge of designing for social interaction among visitors who share a common interest in this environment. Going forward we will further explore the concept of **Social Network for Museums**.
 
 ## 3.2 Project aims
 The objective of our project is to explore the key factors that make people connected to the exhibitions in a museum. Through the use of social and mobile technologies, we will look at ways to motivate social interaction among museum visitors and encourage a connection between visitors and exhibitions. The presentation of artist details can be seen as captions next to a display and in some instances and interactive display of an exhibit presents more information to the visitors. Though information about the author does give insight and background that enables the visitor to be connected to artwork, our project is looking beyond the mere display of more information to capture and maintain visitors’ connection with a piece. We want to extend the discussion surrounding artwork beyond the walls of the museum. There are also existing websites and social media pages such as Facebook where users get to leave comments for galleries at large however we are focused on a shared personal experience. The diagram below illustrates the aims surrounding the project of MuseumX.
@@ -196,9 +311,8 @@ Our target audience is a group of people who like to visit museums. The target a
 
 Additionally, we are not focusing on those who are scholars, connoisseur or professionals in art. Based on our research these people either already have a particular interest to the installations, initial background about what they are going to see, good knowledge about the artist or they are happy to explore the museums themselves delving deeper into the labels and exploring artworks in details. Whether they have an initial background or not, they already feel a connection to the exhibitions as a museum is a special place for inspiration, relaxation or knowledge. Therefore they have no need for additional technological interventions.
 
-## 3.4 Critique of existing solutions & how our approach is different
 
-## 3.5 Connection to social & mobile theories
+## 3.4 Connection to social & mobile theories
 The tangible device would be an ideal platform to present our concept which can connect different spectator with artworks for collaboration and communication. This device can be found in a particular space where . Hence, it is a combination of both mobile and social.
 
 Social Interaction: Our concepts support social interaction where people can have a group conversation to share their perspectives
