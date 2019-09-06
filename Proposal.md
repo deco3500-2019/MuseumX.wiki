@@ -147,7 +147,7 @@ One more example from that museum was listening station where visitors could lis
 On the example below is captured a wall about people who were born in California. Amongst portraits of famous painters museum left blank frames for visitors portrays that can be drawn through touchscreen from the left-hand side. By doing this museum provides visitors with an opportunity to leave their landmark and through this makes them feel more connected as well. 
 
  
-<p align="center"><img width="200" height="300" alt="Screen Shot 2019-09-06 at 3 00 50 pm" src="https://user-images.githubusercontent.com/54301507/64402143-1f0c4080-d0b7-11e9-8901-4b9a20f0e946.png"><p>
+<p align="center"><img width="600" alt="Screen Shot 2019-09-06 at 3 00 50 pm" src="https://user-images.githubusercontent.com/54301507/64402143-1f0c4080-d0b7-11e9-8901-4b9a20f0e946.png"></p>
 <p align="center">Figure 5. Photo of the wall with visitor portraits from the Oakland Museum (Inscho, 2017).</p>
 
 4. **Google Arts and Culture** - This mobile application differs from mentioned above because it is much more functional and works perfectly well. Moreover, it is free and not focused on the specific museum. The account application is linked to Google account so that the user can save liked materials. The application provides with the function of visiting a museum through 3D projection; have articles about specific collections or artefacts, artists, high-quality pictures of artefacts; AR-option to see an object in a real size through a device; function to take a selfie and find matches with various portraits. 
@@ -276,7 +276,9 @@ Users get to stream and tour exhibits/ galleries together regardless of geograph
 As these were generated in a Brainstorm activity we then build on the concepts which resulted in the concept of a *Social Network* for Museum. The insights of round 1 interviews “It is clear that people value much the knowledge about the author, the inspiration behind and other details that could help understand the artefact better and be more connected.”does show that user experience is improved by having prior knowledge and connection to the artist or artwork before visiting the physical museum. The Social Network of Museums gives its users a space to share their thoughts of exhibitions as well as share in commenting on the art. This invites a discussion between two users. 
 
 The image below shows the rough work of arriving at this concept.
-![lena](https://user-images.githubusercontent.com/54301507/64345265-605b0c80-d033-11e9-8363-4b9cf3805f7e.jpeg)
+<img width="527" alt="Screen Shot 2019-09-06 at 3 24 02 pm" src="https://user-images.githubusercontent.com/54301507/64403044-63e5a680-d0ba-11e9-8d47-9bfdb8dc3552.png">
+
+
 
 
 **Interactive Wall**
