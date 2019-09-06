@@ -302,7 +302,7 @@ Rather than focusing on exploring the author of a piece this concept looks at th
 
 We have realized the challenge of designing for social interaction among visitors who share a common interest in this environment. Going forward we will further explore the concept of **Social Network for Museums**.
 
-## 3.2 Project aims
+## 3.2 Project Aims
 The objective of our project is to explore the key factors that make people connected to the exhibitions in a museum. Through the use of social and mobile technologies, we will look at ways to motivate social interaction among museum visitors and encourage a connection between visitors and exhibitions. The presentation of artist details can be seen as captions next to a display and in some instances and interactive display of an exhibit presents more information to the visitors. Though information about the author does give insight and background that enables the visitor to be connected to artwork, our project is looking beyond the mere display of more information to capture and maintain visitors’ connection with a piece. We want to extend the discussion surrounding artwork beyond the walls of the museum. There are also existing websites and social media pages such as Facebook where users get to leave comments for galleries at large however we are focused on a shared personal experience. The diagram below illustrates the aims surrounding the project of MuseumX.
 
 <img width="759" alt="Screen Shot 2019-09-06 at 12 19 41 pm" src="https://user-images.githubusercontent.com/54301507/64396363-c5991700-d0a0-11e9-85e4-ffc27504d80c.png">
